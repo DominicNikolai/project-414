@@ -73,7 +73,6 @@ function initScene() {
     canvas: canvasEl
   });
   renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
-
   scene = new THREE.Scene();
   camera = new THREE.PerspectiveCamera(
     45,
