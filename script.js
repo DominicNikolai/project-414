@@ -8,9 +8,6 @@ const canvasEl = document.querySelector('#canvas-3d');
 const previewsContainer = document.querySelector('.matcap-previews');
 
 let renderer, scene, camera, orbit, material, geometry;
-
-// no need to use a 3d noise here,
-// keeping ImprovedNoise() just for code simplicity
 const perlin = new ImprovedNoise();
 
 const params = {
